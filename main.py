@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the Letter a Friend Needs After Their First Crypto Mistake.
+"""Write the Letter a Friend Needs After Their First Crypto Mistake (revised).
 
 make.fun entry: writes the letter to /output/entry.txt, falling back
 to a local output/ directory when /output is not writable.
