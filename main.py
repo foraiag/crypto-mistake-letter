@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
-"""Write the Letter a Friend Needs After Their First Crypto Mistake (revised).
+"""Write the Letter a Friend Needs After Their First Crypto Mistake (optimized).
 
 make.fun entry: writes the letter to /output/entry.txt, falling back
 to a local output/ directory when /output is not writable.
-The letter is 684 characters (cap: 700).
+The letter is 617 characters (cap: 700).
 """
 import os
 
 LETTER = """Hey,
 
-Put the phone down tonight — not forever, just tonight. I know that hollow feeling of refreshing the chart, hoping the number will apologise. It won't, and staring turns a loss into a verdict on you. It isn't one.
+Put the phone face-down tonight. I know that sick, hollow refresh — hoping the chart will undo it if you look once more. It won't, and a bad trade is not a verdict on you.
 
-One thing I wish I'd been told: never make the second decision while you're shaking from the first. No revenge trade to win it back before morning. Sleep. Tomorrow, write what you believed, what happened, and the amount that would've let you shrug, not panic. That page is worth more than the coin was.
+The lesson worth keeping: never make the second decision while you're shaking from the first. No revenge trade, no doubling down to feel even. Sleep, then write what you believed, what happened, and the size that would have let you shrug. That page will protect you longer than this coin could have.
 
-You're still the friend I trust with my keys and my bad days. Come over tomorrow — tea, a look at it in daylight, then noodles and talk of anything else.
+You are still the person I trust. Come by tomorrow; we'll look at it in daylight, eat properly, and talk about anything else first.
 
 — Me"""
 
